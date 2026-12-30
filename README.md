@@ -23,6 +23,6 @@ This is a Unity-exported Gradle project. Do not use Android Studio for export, b
 
 ## Validation record
 
-The local IL2CPP precompile and Release Gradle build succeeded on 2026-12-30. The resulting APK was approximately 81 MB. The export log contains one non-blocking missing-script warning for the PICO SDK prefab `PipelineExecuteAfter.prefab`. The APK has not been reinstalled or visually retested on the emulator as part of this export validation.
+The local IL2CPP precompile and Release Gradle build succeeded on 2026-12-30. The resulting APK was approximately 81 MB. Unity export logged one non-blocking missing-script warning for the PICO SDK prefab `PipelineExecuteAfter.prefab`. On 2026-12-30, the Release APK was installed and launched on PICO Emulator 6.0.0 with PICO CLI. The captured view showed a black screen with a loading ring while the app process remained active. Logcat repeatedly reported `PassthroughFB: Passthrough effect data is NULL!` and showed no AndroidRuntime fatal exception. Export and APK build succeeded, while the scene UI remains unverified in the emulator. PICO lists VST simulation as an emulator capability, so the current log does not establish whether the issue is emulator configuration or app passthrough initialization.
 
 See [PICO Vibe Lab requirements](https://developer.picoxr.com/document/distribute/pico-vibelab-requirements/) for the current upload rules.
