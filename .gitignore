@@ -1,0 +1,14 @@
+.gradle/
+**/.gradle/
+**/build/
+**/.cxx/
+**/symbols/
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+*.iml
+.idea/
+.vscode/
+unityLibrary/src/main/Il2CppOutputProject/
