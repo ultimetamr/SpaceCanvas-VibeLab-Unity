@@ -3,7 +3,7 @@
 1. 在头显中的 SpaceCanvas 点击“保存工程”。
 2. 将头显通过 USB 连接到电脑，允许 USB 调试。
 3. 在 Unity 编辑模式点击 `导入PICO工程 > 导入工程文件`。
-4. 工具自动读取头显 `/sdcard/Android/data/com.spacecanvas.prototype/files/Projects`，复制到本 Unity 工程的 `DeviceProjects/<设备序列号>/<本次批次>/`，随后打开版本选择窗口。
+4. 工具自动读取头显 `/sdcard/Android/data/com.ultimetamr.spacecanvas/files/Projects`，复制到本 Unity 工程的 `DeviceProjects/<设备序列号>/<本次批次>/`，随后打开版本选择窗口。
 5. 左侧按工程 JSON 的保存时间倒序排列，首个有效版本标记“最新”。选择条目后，右侧显示完整文件路径、工程名、保存时间、物体/分组数量、格式版本、文件指纹及模型缩略图。核对后点击“确认导入此版本”，再保存 Scene。建议在单独的新 Scene 导入。
 
 头显路径才是已保存工程的来源；`DeviceProjects` 是电脑缓存。每次读取使用新批次目录，不修改头显数据，不覆盖之前的电脑副本。离线时在读取失败提示中选择“选择本地文件”，随后可在版本窗口中选择电脑文件。工具记住本工程上次成功导入的位置。

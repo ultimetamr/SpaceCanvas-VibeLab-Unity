@@ -8,7 +8,7 @@ dependencies {
 }
 
 android {
-    namespace "com.spacecanvas.prototype"
+    namespace "com.ultimetamr.spacecanvas"
     ndkPath "F:/software/6000.6.11f1/Editor/Data/PlaybackEngines/AndroidPlayer/NDK"
     ndkVersion "27.2.12479018"
     compileSdk 36
@@ -20,11 +20,11 @@ android {
     }
 
     defaultConfig {
-        applicationId "com.spacecanvas.prototype"
-        versionName "0.3.3"
+        applicationId "com.ultimetamr.spacecanvas"
+        versionName "0.3.4"
         minSdk 29
         targetSdk 36
-        versionCode 6
+        versionCode 7
 
         ndk {
             abiFilters "arm64-v8a"

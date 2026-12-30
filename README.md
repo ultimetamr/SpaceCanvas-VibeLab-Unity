@@ -7,8 +7,8 @@ This repository contains the Unity-generated Android Gradle export prepared for 
 ## Release configuration
 
 - Unity version 6000.6.11f1
-- Application ID `com.spacecanvas.prototype`
-- Application version `0.3.3` with version code `6`
+- Application ID `com.ultimetamr.spacecanvas`
+- Application version `0.3.4` with version code `7`
 - Minimum Android SDK 29 and target SDK 36
 - IL2CPP with the `arm64-v8a` ABI
 - The precompiled `libil2cpp.so` is included under `unityLibrary/src/main/jniLibs/arm64-v8a/`
@@ -23,6 +23,6 @@ This is a Unity-exported Gradle project. Do not use Android Studio for export, b
 
 ## Validation record
 
-The local IL2CPP precompile and Release Gradle build succeeded on 2026-12-30. The resulting APK was approximately 81 MB. Unity export logged one non-blocking missing-script warning for the PICO SDK prefab `PipelineExecuteAfter.prefab`. On 2026-12-30, the Release APK was installed and launched on PICO Emulator 6.0.0 with PICO CLI. The captured view showed a black screen with a loading ring while the app process remained active. Logcat repeatedly reported `PassthroughFB: Passthrough effect data is NULL!` and showed no AndroidRuntime fatal exception. Export and APK build succeeded, while the scene UI remains unverified in the emulator. PICO lists VST simulation as an emulator capability, so the current log does not establish whether the issue is emulator configuration or app passthrough initialization.
+The Release APK was installed and launched on PICO Emulator 6.0.0 with PICO CLI. On first launch, the spatial-data permission had not yet been granted and the screen showed a loading ring. After the user granted permission, the main workspace, model collection, inspector and editing toolbar appeared. The raw emulator capture is 2160×2158 and does not meet Vibe Lab's 2560×1440 detail-image requirement. The 0.3.4 Gradle packaging build reused the previously exported IL2CPP runtime because Unity batch mode exited with code 1 before exporting a fresh runtime. Logcat also reported `PassthroughFB: Passthrough effect data is NULL!`; this did not prevent the workspace from appearing after permission was granted. The build and emulator checks used command-line tools and PICO CLI, with no Android Studio.
 
 See [PICO Vibe Lab requirements](https://developer.picoxr.com/document/distribute/pico-vibelab-requirements/) for the current upload rules.

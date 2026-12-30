@@ -6,7 +6,7 @@
 
 ## 当前真机入口：Full Space MR
 
-打开 Assets/Scenes/SpaceCanvas_FullSpaceMR.unity；菜单 Tools > SpaceCanvas > 打开 Full Space MR 工作台。Android 构建菜单为 Tools > SpaceCanvas > 构建 Full Space MR Android APK，输出 Builds/SpaceCanvas-FullSpaceMR.apk，包名 com.spacecanvas.prototype。
+打开 Assets/Scenes/SpaceCanvas_FullSpaceMR.unity；菜单 Tools > SpaceCanvas > 打开 Full Space MR 工作台。Android 构建菜单为 Tools > SpaceCanvas > 构建 Full Space MR Android APK，输出 Builds/SpaceCanvas-FullSpaceMR.apk，包名 com.ultimetamr.spacecanvas。
 
 当前采用 PICO OpenXR Loader + Unity 渲染 + PICO PassthroughFeature 透视，在独占 Full Space 中显示已保存的客厅工作台、素材库、属性面板与保存/导入/关于开源/撤销按钮。不是四个系统原生 Planar/Volumetric 窗口，不支持以此模式验收 Shared Space 多应用共存。此前的 SpaceCanvas_MR.unity 保留用于追溯；该 Shared Space 入口在当前真机发生协议不匹配，不作为可用设备入口。SpaceCanvas_Start.unity 用于桌面开发。
 
